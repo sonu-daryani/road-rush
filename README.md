@@ -24,6 +24,27 @@ python3 -m http.server 5173
 
 Then go to http://localhost:5173.
 
+## Code layout
+
+`index.html` loads `css/style.css` and the scripts in `js/` in this order. They are plain scripts that share one global scope (no bundler, no ES modules), so the game still opens straight from disk. The order matters because later files use constants and state defined earlier.
+
+| File | Contents |
+| --- | --- |
+| `crazygames.js` | CrazyGames SDK wrapper, save storage, SDK settings |
+| `config.js` | Canvas and road constants, seeded random streams |
+| `levels.js`, `cars.js` | Level and car definitions, unlock rules |
+| `canvas.js` | Canvas setup, resize, touch-device detection |
+| `input.js` | Keyboard, mouse and touch input, button handling |
+| `audio.js`, `music.js` | Sound effects and the per-level music sequencer |
+| `textures.js` | Road and grass tiles built for each level theme |
+| `game.js` | Run state, spawning, tutorial, crashes |
+| `update.js` | The per-frame simulation |
+| `draw-car.js`, `draw-world.js`, `draw-ui.js` | Car, road and weather, HUD and widgets |
+| `screens.js` | Main draw call, menu, level select, garage |
+| `net.js`, `chat.js`, `session.js` | Online play state, chat filter, WebRTC and signalling |
+| `multiplayer-ui.js` | Ghost car, multiplayer HUD, lobby, chat display |
+| `main.js` | Game loop and startup |
+
 ## What is in the game
 
 - Four levels: Green Valley, Desert Highway, Snow Pass and Night City.
