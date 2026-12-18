@@ -2,6 +2,18 @@
 
 A top-down car racing game that runs in the browser. The whole game is one file, `index.html`, with no build step and no dependencies to install.
 
+<p align="center"><img src="docs/gameplay.gif" alt="Road Rush gameplay" width="300"></p>
+
+## Screenshots
+
+| Menu | Level select | Garage |
+| --- | --- | --- |
+| <img src="docs/menu.png" width="220"> | <img src="docs/levels.png" width="220"> | <img src="docs/garage.png" width="220"> |
+
+| Green Valley | Desert Highway | Snow Pass | Night City |
+| --- | --- | --- | --- |
+| <img src="docs/green-valley.png" width="165"> | <img src="docs/desert-highway.png" width="165"> | <img src="docs/snow-pass.png" width="165"> | <img src="docs/night-city.png" width="165"> |
+
 ## Play
 
 Open `index.html` in a browser. Multiplayer needs the page served over http, so for that run a local server instead:
